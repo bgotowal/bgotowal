@@ -22,7 +22,7 @@ Interested in how trusted execution, cryptography and AI infrastructure come tog
 
 ### 03 / Open Source
 
-Contributing to the Intel Confidential Computing ecosystem, developing software libraries, SDKs and tools.
+Contributing to Intel's Confidential Computing projects, with a focus on C++ libraries, SDKs, attestation tooling and developer workflows.
 
 ---
 
